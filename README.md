@@ -1,6 +1,6 @@
 # Simhub
 A custom-designed macropad design for my sim-racing use, and for general purpose as well.
-This isn't physical at the moment, but rather a design you use to build your own macropad!
+The physical build is in progress, waiting on 3d-printed parts. Soldered everything.
 
 # Features:
 * 3D - printed custom case
