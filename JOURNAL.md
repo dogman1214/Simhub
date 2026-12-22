@@ -99,3 +99,11 @@ the journal is set up. The main problem is hackatime timing. The problem is that
 <img width="1504" height="1040" alt="image" src="https://github.com/user-attachments/assets/1764acb7-d4c6-44aa-910e-aec670527702" />
 
 **Total time spent: 0.5 hours**
+
+# 12/21/2026: Assembled the case
+So i asembled the case, I lapsed it lets go. One problem was the USB-C port was far lower than expected, so i had to cut an extra part out so I could plug in USB-C cable. But after that it was smooth sailing. Initially I wanted to put in heatset insters, but the holes served too small. So I just put the m3 screws straight in, it threaded and cept the top and bottom of the cases together, which was pretty neat. But I added washers and nuts n top for extra durability. The next step would now be writing the firmware and all.
+<img width="1316" height="1755" alt="20261221_183847" src="https://github.com/user-attachments/assets/7fe206ad-b90a-4a26-bf60-2fc7e597ab10" />
+<img width="2715" height="3619" alt="20261221_183901" src="https://github.com/user-attachments/assets/506d63e1-8e02-4db4-ac76-7a9d01613373" />
+<img width="1245" height="1660" alt="20261221_191728" src="https://github.com/user-attachments/assets/6b57303b-ae59-4687-a2f5-a048adf62e3b" />
+
+**Total time spent: 0.7 hours**
