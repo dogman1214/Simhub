@@ -105,5 +105,5 @@ So i asembled the case, I lapsed it lets go. One problem was the USB-C port was 
 <img width="1316" height="1755" alt="20261221_183847" src="https://github.com/user-attachments/assets/7fe206ad-b90a-4a26-bf60-2fc7e597ab10" />
 <img width="2715" height="3619" alt="20261221_183901" src="https://github.com/user-attachments/assets/506d63e1-8e02-4db4-ac76-7a9d01613373" />
 <img width="1245" height="1660" alt="20261221_191728" src="https://github.com/user-attachments/assets/6b57303b-ae59-4687-a2f5-a048adf62e3b" />
-
+https://lapse.hackclub.com/timelapse/eqCk7hK3kKFc
 **Total time spent: 0.7 hours**
