@@ -107,3 +107,9 @@ So i asembled the case, I lapsed it lets go. One problem was the USB-C port was 
 <img width="1245" height="1660" alt="20261221_191728" src="https://github.com/user-attachments/assets/6b57303b-ae59-4687-a2f5-a048adf62e3b" />
 https://lapse.hackclub.com/timelapse/eqCk7hK3kKFc
 **Total time spent: 0.7 hours**
+
+# 12/31/2026: Submitting final product
+I got the fimware up an running, ima be completely onest, I used the help of AI to write the firmware. And I think im going to submit now. 
+<img width="3000" height="4000" alt="20261231_141302" src="https://github.com/user-attachments/assets/cc112eb1-ecd3-461e-835d-79160394d019" />
+
+*Total time spent: 0.15 hours**
