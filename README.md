@@ -7,6 +7,11 @@ The physical build is in progress, waiting on 3d-printed parts. Soldered everyth
 * 3 x 4 switch arrangement
 * EC11 rotary encoder, with a switch built in
 * USB-C connectivity
+
+# Final Product:
+https://drive.google.com/file/d/1Tjz2Xz2tvOZm16LzNHr9qllTlRP8kTNd/view?usp=sharing
+<img width="3000" height="4000" alt="20261231_141302" src="https://github.com/user-attachments/assets/d7d0497d-7dbd-4c3b-a3ed-aea7b4407289" />
+
 # CAD Model:
 
 Everything is secured in place with 4 M3 screws and bolts, with the bolts serving a dual purpose as the base legs. The case is to be 3d-printed, along with the knob for the rotary encoder.
